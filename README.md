@@ -21,10 +21,6 @@ The article and charts are complete for the current export. Alternative cluster-
 
 Before publishing, review point-level release for privacy. Do not publish API keys, raw comments, private annotation files, IDs, or collection databases. Remove private outputs and credentials from any notebook you publish. The earlier pilot repository is https://github.com/jjwhite224/midtermdiscourseanalysis. The intended new repository is `jjwhite224/digital-electorate`; create it before deployment.
 
-## Deploy on GitHub Pages
-
-Copy the contents of this directory (not the enclosing directory) into the repository publishing root. Commit, then choose Settings → Pages → Deploy from a branch, selecting the appropriate branch and folder. All paths are relative. Check the published site and data download before sharing.
-
 ## Research source and reproducibility
 
 `notebooks/experiment4_corpus_first.ipynb` contains the original notebook source with all cell outputs stripped; it has not been rerun. `research/channel_selection.csv` preserves public roster metadata. See `research/README.md` for outstanding validation and provenance limitations. No private collection records are included. Run `python scripts/validate_public_data.py` to check the public data consistency.
