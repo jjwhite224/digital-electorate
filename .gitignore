@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.env.*
+*PRIVATE*
+*.sqlite
+*.sqlite3
+*.db
+Political_YouTube_Research/

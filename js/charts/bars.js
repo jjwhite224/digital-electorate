@@ -1,0 +1,3 @@
+import {el,pct,fmt} from '../data.js';
+// Reusable editorial bar chart. Input rows: {label, value, count}.
+export function renderBars(node,rows){node.replaceChildren();const max=Math.max(1,...rows.map(r=>r.value));for(const r of rows){const line=el('div',undefined,'bar-row'),label=el('span',r.label,'bar-label'),track=el('div',undefined,'bar-track'),fill=el('div',undefined,'bar-fill'),value=el('span',pct(r.value),'bar-value');if(r.color)fill.style.background=r.color;fill.style.width=`${r.value/max*100}%`;track.append(fill);track.setAttribute('aria-hidden','true');value.title=`${fmt(r.count)} comments`;line.append(label,track,value);node.append(line);}}
