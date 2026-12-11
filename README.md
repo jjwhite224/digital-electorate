@@ -2,9 +2,6 @@
 
 Jelani White · A visual investigation of sampled political discourse during the 2026 midterms.
 
-## Run locally
-
-Extract the ZIP, open this directory in VS Code, and run `python -m http.server 8000` (Windows: `py -m http.server 8000`). Open http://localhost:8000. Do not double-click the HTML: browser modules and JSON fetches require HTTP. No npm packages, external fonts, or API keys are necessary.
 
 ## File map
 
